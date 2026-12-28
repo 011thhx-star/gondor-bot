@@ -1,0 +1,16 @@
+{
+"name": "gondor-bot",
+"version": "1.0.0",
+"description": "Bot medieval de XP, níveis e moderação para Discord",
+"main": "index.js",
+"scripts": {
+"start": "node index.js"
+},
+"engines": {
+"node": ">=22.13.0"
+},
+"dependencies": {
+"discord.js": "^14.17.0",
+"dotenv": "^16.4.7"
+}
+}
